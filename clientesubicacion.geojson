@@ -1,0 +1,15 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "Nombre": "Cero Cien Ingeniería"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [ -66.84541, 10.49683 ] 
+      }
+    }
+  ]
+}
